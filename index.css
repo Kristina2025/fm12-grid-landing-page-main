@@ -1,0 +1,147 @@
+/* .h4wmrk {
+  fill: red;
+  d: path(
+    "M1024 640q79 0 149 30t122 83t82 122t31 149q0 79-30 149t-83 122t-122 82t-149 31q-79 0-149-30t-122-83t-82-122t-31-149q0-79 30-149t83-122t122-82t149-31"
+  );
+} */
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/inter/inter-variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-blue-700: #2854fe;
+  --color-blue-600: #325cff;
+  --color-blue-400: #4784ff;
+  --color-blue-200: #c1ceff;
+}
+
+body {
+  font-family: "Inter";
+  min-height: 100vh;
+  background-color: var(--color-blue-700);
+  color: var(--color-white);
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  border: none;
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-blue-700);
+}
+
+main {
+  display: grid;
+}
+
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar,
+.stat,
+.hero,
+.footer {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--color-blue-400);
+}
+
+.nav-links {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  transform: translateX(100%);
+  transition: transform 300ms ease;
+}
+
+.nav-menu.open {
+  transform: translateX(0);
+}
+
+.logo-text {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-white);
+  margin-left: 6px;
+}
+
+.logo-text::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-white);
+  border-radius: 50%;
+}
+
+.hero {
+  padding: 3.5rem 2rem;
+}
+
+.hero__title {
+  font-size: 2.75rem;
+  letter-spacing: -2px;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.hero__description {
+  font-size: 1.063rem;
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+.stat__data {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12rem;
+}
+
+.stat__num {
+  font-size: 2.25rem;
+  font-weight: 500;
+}
+
+.stat__info-subtitle {
+  font-size: 1.063rem;
+  line-height: 1.65;
+  font-weight: 500;
+}
+
+.stat__info-description {
+  font-size: 0.875rem;
+  letter-spacing: -0.25px;
+  color: var(--color-blue-200);
+}
+
+.footer {
+  border-bottom: none;
+  font-size: 0.875rem;
+  color: var(--color-blue-200);
+}
